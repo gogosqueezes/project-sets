@@ -1,3 +1,9 @@
+Analysis: 
+My data showed a strong positive correlation of 0.997 (very close to 1) between watermelon weight and price. My 
+model had an MAE of 11.9048 BDT, an MSE of 180.0454 BDT, and an R-squared value of 0.7119, meaning it explained 
+approximately 71.19% of the variation in testing prices. Overall, my model performed pretty well because it 
+had a relatively low average prediction error and explained 71.19% of the variation in testing prices.
+
 1. Why did you decide to research this topic?
     I decided to research this topic because I was interested in seeing how accurately the price of a watermelon could
     be predicted based on its weight. I also was interested when I saw the data set on Kraggle because watermelons
