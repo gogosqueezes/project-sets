@@ -1,0 +1,26 @@
+1. Why did you decide to research this topic?
+    I decided to research this topic because I was interested in seeing how accurately the price of a watermelon could
+    be predicted based on its weight. I also was interested when I saw the data set on Kraggle because watermelons
+    are one of my favorite fruits, and I always wonder what kind of method grocery stores use when measuring the
+    weight of fruit. 
+
+2. About the data collection: What type (category) of data are you collecting? 
+Was there any existing data on this topic, or did you have to gather it all yourself? 
+Was it hard or easy to obtain?
+    My dataset contains quantitative numerical data. The independent variable is the weight of a watermelon in 
+    kilograms, and the dependent variable is its price in Bangladeshi Taka (BDT). I found an existing dataset 
+    on Kaggle, so I did not have to collect the data myself. According to the creator on Kraggle, the data was 
+    collected by visiting a market and asking sellers about watermelon prices. The data was relatively easy to 
+    obtain, but it only contained 10 observations which is not great for accuracy. Also, the data is collected
+    in a different country, so my finding may not be as accurate in the U.S.
+
+3. Who might this data and your findings be useful for?
+    This data could be useful for both customers and people who sell fruit (mainly in Bangladesh). 
+    Customers would be able to use it to budget their grocery lists and determine if they are over paying or 
+    under paying for the watermelon, while people who sell fruit can use it in order to see what price they should
+    sell each watermelon at depending on their weight.
+
+4. What questions are you left with?
+    I am left with the question about if the data I collected would hold up in other countries, such as in the U.S. 
+    I also wonder how other factors, such as the quality of the watermelon, the season, where the watermelon is 
+    farmed/grown/sold, and the market demand for watermelon affects its price on top of the weight.
